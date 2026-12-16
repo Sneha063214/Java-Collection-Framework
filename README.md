@@ -45,21 +45,8 @@ A collection of Java programs demonstrating the concepts and practical implement
 
 This repository documents my learning and hands-on practice of Java Collections Framework concepts through coding examples and implementations.
 
-## 🚀 Getting Started
 
-1. Clone the repository:
 
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-
-2. Open the project in IntelliJ IDEA.
-3. Make sure Java JDK is configured.
-4. Run the Java files to explore the implementations.
-
-## 👩‍💻 Author
-
-**Sneha Sharma**
 
 
 
